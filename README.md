@@ -1,8 +1,8 @@
 <div align="center">
 
-![Boot2Kernel](https://capsule-render.vercel.app/api?type=waving&color=0:0A1A2E,50:1E3A5F,100:00BFFF&height=180&section=header&text=Boot2Kernel&fontSize=48&fontColor=ffffff)
+![Boot to Kernel](https://capsule-render.vercel.app/api?type=waving&color=0:0A1A2E,50:1E3A5F,100:00BFFF&height=180&section=header&text=Boot%20to%20Kernel&fontSize=48&fontColor=ffffff)
 
-[Boot2Kernel](https://github.com/nilprajapati97/02_Boot2Kernel) · [DesignDecode](https://github.com/nilprajapati97/01_DesignDecode) · [Systems Programming](https://github.com/nilprajapati97/11_Class_Training)
+[Boot to Kernel](https://github.com/nilprajapati97/boot-to-kernel) · [Silicon Decoded](https://github.com/nilprajapati97/silicon-decoded) · [Byte Lab](https://github.com/nilprajapati97/byte-lab)
 
 </div>
 
