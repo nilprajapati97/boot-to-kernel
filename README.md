@@ -1,6 +1,6 @@
 <div align="center">
 
-![Embedded Linux Handbook — Boot to Kernel](assets/embedded-linux-handbook.svg)
+![Embedded Linux Handbook](assets/embedded-linux-handbook.svg)
 
 **Board bring-up · Bootloader · BSP · Kernel internals · Device drivers · Debugging**
 
@@ -18,11 +18,11 @@ Designed for embedded software engineers, Linux device-driver developers, BSP en
 
 | I want to… | Recommended starting point |
 | :--- | :--- |
-| Bring up a new Linux board | [Board bring-up guide](01_BoardBringup/01_Custom_Linux_Board_Bringup/README.md) → [Bootloader](02_UBoot/) → [BSP](03_BSP/README.md) |
-| Learn Linux kernel fundamentals | [Memory management](06_MemoryManagement/) → [Kernel threads and synchronization](07_KernelThread/README.md) → [Interrupts](08_Interrupt/README.md) |
-| Write or debug a driver | [Driver fundamentals](04_Drivers/README.md) → [Device tree](05_DeviceTree/) → [I²C probe troubleshooting](04_Drivers/06_I2C_Driver/00_I2C_Protocol/03_Failure_During_Probe.md) |
-| Explore multimedia | [DRM/KMS graphics](04_Drivers/03_Peripheral/01_DisplayInternal/03_DRM_KMS_GraphicStack/README.md) → [Camera subsystems](14_Camera_Subsystems/README.md) |
-| Diagnose a system failure | [Debug tool selection](11_Linux_Kernel_Debug/00_Tool_Selection_Guide.md) → [Kernel debugging overview](11_Linux_Kernel_Debug/01_Kernel_Debug_Overview.md) |
+| Bring up a new Linux board | [Board bring-up guide](01-board-bringup/01_Custom_Linux_Board_Bringup/README.md) → [Bootloader](02-bootloader/) → [BSP](03-board-support-package/README.md) |
+| Learn Linux kernel fundamentals | [Memory management](06-memory-management/) → [Kernel threads and synchronization](07-kernel-concurrency/README.md) → [Interrupts](08-interrupt-subsystem/README.md) |
+| Write or debug a driver | [Driver fundamentals](04-device-drivers/README.md) → [Device tree](05-device-tree/) → [I²C probe troubleshooting](04-device-drivers/06_I2C_Driver/00_I2C_Protocol/03_Failure_During_Probe.md) |
+| Explore multimedia | [DRM/KMS graphics](04-device-drivers/03_Peripheral/01_DisplayInternal/03_DRM_KMS_GraphicStack/README.md) → [Camera subsystems](14-camera-subsystems/README.md) |
+| Diagnose a system failure | [Debug tool selection](11-kernel-debugging/00_Tool_Selection_Guide.md) → [Kernel debugging overview](11-kernel-debugging/01_Kernel_Debug_Overview.md) |
 
 ## Engineering roadmap
 
@@ -41,49 +41,49 @@ flowchart TD
 
 ## Topic index
 
-The existing directory structure is retained so bookmarks, internal links and clone paths remain stable.
+Topics are organized with consistent, numbered directory names. Use the links below to navigate the current structure.
 
 ### 01 — Platform bring-up & integration
 
 | Track | Contents |
 | :--- | :--- |
-| [Board bring-up](01_BoardBringup/) | Hardware checklists, bootloader, kernel, root filesystem and peripheral bring-up |
-| [U-Boot & bootloader](02_UBoot/) | Boot flow, images, bootloader concepts and boot-time optimization |
-| [Board support package](03_BSP/) | BSP topics, compilation and integration workflows |
-| [Device tree](05_DeviceTree/) | Hardware description, parsing and device discovery |
-| [Toolchains & build systems](10_ToolChain/) | Buildroot and embedded project lifecycle |
+| [Board bring-up](01-board-bringup/) | Hardware checklists, bootloader, kernel, root filesystem and peripheral bring-up |
+| [U-Boot & bootloader](02-bootloader/) | Boot flow, images, bootloader concepts and boot-time optimization |
+| [Board support package](03-board-support-package/) | BSP topics, compilation and integration workflows |
+| [Device tree](05-device-tree/) | Hardware description, parsing and device discovery |
+| [Toolchains & build systems](10-build-toolchain/) | Buildroot and embedded project lifecycle |
 
 ### 02 — Kernel internals
 
 | Track | Contents |
 | :--- | :--- |
-| [Memory management](06_MemoryManagement/) | ARM64 architecture, allocation, memory APIs and debugging |
-| [Kernel threads & synchronization](07_KernelThread/) | Thread execution, synchronization and concurrency |
-| [Interrupt subsystem](08_Interrupt/) | IRQ handling, GIC, ARM64 interrupts and interrupt internals |
-| [System interfaces](09_SysFiles/) | Sysfs and wait queues |
-| [Linux security](12_LinuxSecurity/) | Security subsystems, LSM, memory protection and filesystem integrity |
+| [Memory management](06-memory-management/) | ARM64 architecture, allocation, memory APIs and debugging |
+| [Kernel threads & synchronization](07-kernel-concurrency/) | Thread execution, synchronization and concurrency |
+| [Interrupt subsystem](08-interrupt-subsystem/) | IRQ handling, GIC, ARM64 interrupts and interrupt internals |
+| [System interfaces](09-kernel-interfaces/) | Sysfs and wait queues |
+| [Linux security](12-linux-security/) | Security subsystems, LSM, memory protection and filesystem integrity |
 
 ### 03 — Device drivers & subsystems
 
 | Track | Contents |
 | :--- | :--- |
-| [Device drivers](04_Drivers/) | Character, network, platform, GPIO and I²C driver material |
-| [Communication protocols](13_Protocols/) | J1939 and Modbus |
-| [Camera subsystems](14_Camera_Subsystems/) | V4L2, media framework, MIPI CSI-2, ISP and camera debugging |
+| [Device drivers](04-device-drivers/) | Character, network, platform, GPIO and I²C driver material |
+| [Communication protocols](13-communication-protocols/) | J1939 and Modbus |
+| [Camera subsystems](14-camera-subsystems/) | V4L2, media framework, MIPI CSI-2, ISP and camera debugging |
 
 Explore the driver stack:
 
-- [Character drivers](04_Drivers/01_CharDriver/) · [Network drivers](04_Drivers/02_NetworkDriver/) · [Platform drivers](04_Drivers/04_Platform/)
-- [GPIO](04_Drivers/05_GPIODriver/) · [I²C](04_Drivers/06_I2C_Driver/) · [SPI](04_Drivers/03_Peripheral/07_SPI_Driver/)
-- [Display internals](04_Drivers/03_Peripheral/01_DisplayInternal/) · [DRM/KMS](04_Drivers/03_Peripheral/01_DisplayInternal/03_DRM_KMS_GraphicStack/) · [MIPI DSI](04_Drivers/03_Peripheral/01_DisplayInternal/04_MIPI_DSI_HostController/)
+- [Character drivers](04-device-drivers/01_CharDriver/) · [Network drivers](04-device-drivers/02_NetworkDriver/) · [Platform drivers](04-device-drivers/04_Platform/)
+- [GPIO](04-device-drivers/05_GPIODriver/) · [I²C](04-device-drivers/06_I2C_Driver/) · [SPI](04-device-drivers/03_Peripheral/07_SPI_Driver/)
+- [Display internals](04-device-drivers/03_Peripheral/01_DisplayInternal/) · [DRM/KMS](04-device-drivers/03_Peripheral/01_DisplayInternal/03_DRM_KMS_GraphicStack/) · [MIPI DSI](04-device-drivers/03_Peripheral/01_DisplayInternal/04_MIPI_DSI_HostController/)
 
 ### 04 — Debugging & real-time systems
 
 | Track | Contents |
 | :--- | :--- |
-| [Linux kernel debugging](11_Linux_Kernel_Debug/) | JTAG, kdump, RAM dumps, kernel crashes and crash utility |
-| [Real-time operating systems](15_RTOS/) | QNX, Zephyr and RTOS architecture |
-| [Exploration & practice](Explore/) | Driver initialization, probe behavior, system calls and technical questions |
+| [Linux kernel debugging](11-kernel-debugging/) | JTAG, kdump, RAM dumps, kernel crashes and crash utility |
+| [Real-time operating systems](15-real-time-systems/) | QNX, Zephyr and RTOS architecture |
+| [Exploration & practice](16-experiments/) | Driver initialization, probe behavior, system calls and technical questions |
 
 ## Debugging lab
 
@@ -91,14 +91,14 @@ Explore the driver stack:
 
 When an I²C peripheral stays silent, first establish whether Linux reached the driver's probe function. This helps narrow the failure to device creation, driver matching, dependency initialization or a transaction on the bus.
 
-1. [Protocol notes](04_Drivers/06_I2C_Driver/00_I2C_Protocol/01_I2C_Protocol.Md) — address, direction and acknowledgement bits.
-2. [Boot-time failures](04_Drivers/06_I2C_Driver/00_I2C_Protocol/02_Failure_During_Bootup.md) — device missing during startup.
-3. [Probe failures](04_Drivers/06_I2C_Driver/00_I2C_Protocol/03_Failure_During_Probe.md) — driver starts initialization but cannot finish.
+1. [Protocol notes](04-device-drivers/06_I2C_Driver/00_I2C_Protocol/01_I2C_Protocol.Md) — address, direction and acknowledgement bits.
+2. [Boot-time failures](04-device-drivers/06_I2C_Driver/00_I2C_Protocol/02_Failure_During_Bootup.md) — device missing during startup.
+3. [Probe failures](04-device-drivers/06_I2C_Driver/00_I2C_Protocol/03_Failure_During_Probe.md) — driver starts initialization but cannot finish.
 
 <details>
 <summary><b>I²C byte-read timing diagram</b></summary>
 
-![I²C byte read timing diagram](04_Drivers/06_I2C_Driver/00_I2C_Protocol/00_I2C_Read_Byte.png)
+![I²C byte read timing diagram](04-device-drivers/06_I2C_Driver/00_I2C_Protocol/00_I2C_Read_Byte.png)
 
 </details>
 
