@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+<title id="t">Embedded Linux Handbook</title><desc id="d">Engineering reference from hardware bring-up to Linux kernel, drivers, and system debugging.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e2c"/><stop offset="1" stop-color="#081019"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#22394c" stroke-width=".8"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="338" rx="18" fill="url(#bg)" stroke="#30495a"/>
+<rect x="1" y="1" width="1198" height="338" rx="18" fill="url(#grid)" opacity=".46"/>
+<g font-family="monospace" fill="#70dec5"><text x="48" y="50" font-size="17" letter-spacing="2">BOOT TO KERNEL / ENGINEERING REFERENCE</text>
+<text x="48" y="109" font-size="50" font-weight="700" font-family="Arial, Helvetica, sans-serif" fill="#f2f7fc">Embedded Linux</text>
+<text x="48" y="161" font-size="50" font-weight="700" font-family="Arial, Helvetica, sans-serif" fill="#f2f7fc">Handbook</text>
+<text x="48" y="203" font-size="22" font-family="Arial, Helvetica, sans-serif" fill="#b8cbdc">From first boot to deep system debugging.</text>
+<path d="M48 230H700" stroke="#365267"/>
+<text x="48" y="263" font-size="17" fill="#e1edf5">BSP  /  KERNEL  /  DRIVERS  /  SUBSYSTEMS</text>
+<text x="48" y="304" font-size="15" fill="#70dec5">ANIL PRAJAPATI</text><text x="700" y="304" font-size="15" fill="#9ab4c8" text-anchor="end">15 TECHNICAL TRACKS</text></g>
+<g font-family="monospace" font-size="14" fill="#d3e7ef" text-anchor="middle">
+<path d="M965 61V291" stroke="#67d9bf" stroke-width="2" fill="none" stroke-dasharray="3 6"/>
+<g fill="#122d3a" stroke="#4b9f98" stroke-width="1.5"><rect x="837" y="35" width="256" height="43" rx="9"/><rect x="837" y="94" width="256" height="43" rx="9"/><rect x="837" y="153" width="256" height="43" rx="9"/><rect x="837" y="212" width="256" height="43" rx="9"/><rect x="837" y="271" width="256" height="34" rx="9"/></g>
+<text x="965" y="61">HARDWARE / SoC</text><text x="965" y="120">BOOTLOADER / BSP</text><text x="965" y="179">LINUX KERNEL</text><text x="965" y="238">DRIVERS / SUBSYSTEMS</text><text x="965" y="293">VALIDATION</text>
+<g fill="#70dec5"><circle cx="965" cy="86" r="3"/><circle cx="965" cy="145" r="3"/><circle cx="965" cy="204" r="3"/><circle cx="965" cy="263" r="3"/></g>
+<path d="M815 56H780V174H815M815 115H798V233H815M1110 175H1150V288H1110M1110 56H1132V115H1110" fill="none" stroke="#315162" stroke-width="1.5"/></g>
+</svg>
